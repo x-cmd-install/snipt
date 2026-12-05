@@ -10,6 +10,17 @@
     - dominiquini@aur
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: snipt
+  visiblename: snipt
+  version: 0.1.0
+  origversion: null
+  status: outdated
+  summary: Powerful text snippet expansion tool
+  maintainers:
+    - 2210227279@qq.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: snipt
   visiblename: snipt
