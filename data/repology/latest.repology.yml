@@ -32,3 +32,15 @@
     - 2210227279@qq.com
   licenses:
     - MIT
+- repo: vaur
+  srcname: snipt-bin
+  binname: snipt-bin
+  visiblename: snipt-bin
+  version: 0.1.5
+  origversion: 0.1.5-1
+  status: newest
+  summary: Multiple remote platform snippet-code manager command
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
